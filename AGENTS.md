@@ -1,0 +1,9 @@
+# Manutenção do HomeOS
+- Trabalhe a partir deste diretório com Node 24 e npm ci. Leia PLAN.md, README.md e PROGRESS.md. Atualize o progresso após cada etapa.
+- Mantenha o app estático, funcional sem rede após o primeiro cache, sem anúncios, telemetria, novas permissões implícitas, upload ou serviços pagos obrigatórios. Integrações futuras precisam de adaptadores opt-in e consentimento para cada destino.
+- Não adicione dados privados ao repositório, exemplos, logs, capturas ou artefatos da CI. Preserve CSP, escape por React e validação estrita de arquivos. Nunca trate bloqueio de interface como criptografia.
+- Separe apresentação, catálogo, domínio, banco e portabilidade. Antes de mudar nomes de módulos ou chaves em português, migre registros e backups. Não renomeie campos persistidos sem conversão e testes com a versão anterior.
+- Use UUID, índice por imóvel e transações Dexie. Cheque propriedade, origem demo, vínculos, conflitos de revisão e exclusão com dependentes. Mudanças visuais e de ativação nunca devem excluir registros. Mantenha compatibilidade com versões anteriores usando migrações aditivas.
+- Dinheiro em centavos inteiros. Preserve ausências, não conte pagamentos vinculados duas vezes e teste valores limítrofes, exclusão e edição. Datas civis em São Paulo e visualização pt-BR.
+- Preserve perfis, modos, ocultação independente de alertas, botões acessíveis equivalentes ao arraste, áreas seguras e fontes locais. Valide contraste e larguras de 320, 390 e 1440 px. Teste no Safari instalado antes de afirmar compatibilidade com um aparelho físico.
+- Execute npm test, npm run build e npm run e2e. Verifique recuperação de backup com anexos, versão de esquema, perda de rede, reabertura, atualização do service worker e subdiretório do Pages. Teste Chromium e WebKit. Nunca publique node_modules, test-results, backups ou o banco. Publique apenas dist após autorização.
